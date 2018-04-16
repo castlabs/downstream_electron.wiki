@@ -6,5 +6,5 @@ DOWNstream is an open-source plugin for use with Electron allowing encrypted MPE
 https://castlabs.github.io/downstream_electron/
 
 ## License
-Copyright (C) 2017 Castlabs GmbH.
+Copyright (C) 2018 Castlabs GmbH.
 Licensed under the Apache License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0
